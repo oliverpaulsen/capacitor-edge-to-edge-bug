@@ -3,6 +3,7 @@
 /// <reference types="@capacitor/splash-screen" />
 
 import { CapacitorConfig } from '@capacitor/cli';
+import { KeyboardResize } from '@capacitor/keyboard';
 
 const config: CapacitorConfig = {
   appId: 'com.capacitorjs.app.testapp',
@@ -23,8 +24,11 @@ const config: CapacitorConfig = {
       iconColor: '#CE0B7C',
     },
     PushNotifications: {
-      presentationOptions: ["alert", "sound"]
-    }
+      presentationOptions: ['alert', 'sound'],
+    },
+    Keyboard: {
+      resizeOnFullScreen: true,
+    },
   },
 };
 

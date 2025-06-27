@@ -52,6 +52,7 @@
     "@capacitor/status-bar": "^7.0.0",
     "@capacitor/text-zoom": "^7.0.0",
     "@capacitor/toast": "^7.0.0",
+    "@capawesome/capacitor-android-edge-to-edge-support": "^7.2.2",
     "@ionic/pwa-elements": "^3.1.1",
     "@ionic/react": "^7.0.0",
     "@ionic/react-router": "^7.0.0",

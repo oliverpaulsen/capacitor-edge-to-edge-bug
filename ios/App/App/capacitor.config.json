@@ -21,6 +21,9 @@
 				"alert",
 				"sound"
 			]
+		},
+		"Keyboard": {
+			"resizeOnFullScreen": true
 		}
 	},
 	"packageClassList": [
